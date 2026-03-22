@@ -1,0 +1,15 @@
+{
+  "total_pdfs_processed": 58,
+  "total_chunks_generated": 4258,
+  "failed_pdfs": 5,
+  "output_file": "d:\\webDev\\more-projects\\college\\harsh\\backend\\data\\training_dataset.jsonl",
+  "file_size_mb": 6.28,
+  "label_distribution": {
+    "Vector_Borne_Disease": 3511,
+    "Mixed": 747
+  },
+  "source_distribution": {
+    "National Centre for Vector Borne Diseases Control (NCVBDC), MoHFW": 43,
+    "National Health Mission (NHM), MoHFW": 15
+  }
+}

@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Document Classifier — AI-Powered Analysis for Public Health</title>
+    <meta name="description" content="Classify Indian public health documents into TB Control, Immunization, Mental Health, Vector Borne Disease categories using AI-powered DistilBERT model with 99.65% accuracy.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!--  NAVIGATION BAR                                     -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="nav-logo">
+                <div class="nav-logo-icon">H</div>
+                <span class="nav-logo-text">HealthDoc AI</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#app-section">Classifier</a></li>
+                <li><a href="#app-section" class="nav-cta">Get Started →</a></li>
+            </ul>
+
+            <button class="nav-hamburger" id="navHamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!--  HERO SECTION                                       -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">AI-Powered Classification</div>
+
+                <h1 class="hero-title">
+                    Your AI Partner in<br>
+                    <span class="highlight">Health Document</span><br>
+                    Analysis
+                </h1>
+
+                <p class="hero-subtitle">
+                    Classify Indian public health program documents instantly with our DistilBERT-powered AI. Identify TB Control, Immunization, Mental Health, and more — effortlessly.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#app-section" class="btn-hero-primary">
+                        Start Classifying →
+                    </a>
+                    <a href="#features" class="btn-hero-secondary">
+                        Learn More
+                    </a>
+                </div>
+
+                <div class="hero-tags">
+                    <span class="hero-tag">TB Control</span>
+                    <span class="hero-tag">Immunization</span>
+                    <span class="hero-tag">Mental Health</span>
+                    <span class="hero-tag">Vector Borne</span>
+                    <span class="hero-tag">Mixed</span>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-card-stack">
+                    <!-- Floating Card 1: Accuracy -->
+                    <div class="floating-card floating-card-1">
+                        <div class="fc-label">Model Accuracy</div>
+                        <div class="fc-value">99.65%</div>
+                        <div class="fc-bar">
+                            <div class="fc-bar-fill"></div>
+                        </div>
+                    </div>
+
+                    <!-- Floating Card 2: AI Feature -->
+                    <div class="floating-card floating-card-2">
+                        <div class="fc-icon">🧠</div>
+                        <div class="fc-title">DistilBERT Engine</div>
+                        <div class="fc-desc">66.9M parameters trained on public health datasets</div>
+                    </div>
+
+                    <!-- Floating Card 3: Categories -->
+                    <div class="floating-card floating-card-3">
+                        <div class="fc-row">
+                            <span class="fc-dot" style="background: #2563eb;"></span>
+                            <span class="fc-cat-name">TB Control</span>
+                            <span class="fc-cat-score">98.2%</span>
+                        </div>
+                        <div class="fc-row">
+                            <span class="fc-dot" style="background: #16a34a;"></span>
+                            <span class="fc-cat-name">Immunization</span>
+                            <span class="fc-cat-score">99.8%</span>
+                        </div>
+                        <div class="fc-row">
+                            <span class="fc-dot" style="background: #e11d48;"></span>
+                            <span class="fc-cat-name">Mental Health</span>
+                            <span class="fc-cat-score">99.1%</span>
+                        </div>
+                        <div class="fc-row">
+                            <span class="fc-dot" style="background: #ea580c;"></span>
+                            <span class="fc-cat-name">Vector Borne</span>
+                            <span class="fc-cat-score">99.9%</span>
+                        </div>
+                        <div class="fc-row">
+                            <span class="fc-dot" style="background: #7c3aed;"></span>
+                            <span class="fc-cat-name">Mixed</span>
+                            <span class="fc-cat-score">97.5%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!--  TRUST BADGES                                       -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-label">Built with Cutting-Edge AI</div>
+            <div class="trust-badges">
+                <div class="trust-badge">
+                    <div class="trust-badge-value">99.65%</div>
+                    <div class="trust-badge-label">Accuracy</div>
+                </div>
+                <div class="trust-badge">
+                    <div class="trust-badge-value">66.9M</div>
+                    <div class="trust-badge-label">Parameters</div>
+                </div>
+                <div class="trust-badge">
+                    <div class="trust-badge-value">5</div>
+                    <div class="trust-badge-label">Categories</div>
+                </div>
+                <div class="trust-badge">
+                    <div class="trust-badge-value">4,258</div>
+                    <div class="trust-badge-label">Training Samples</div>
+                </div>
+                <div class="trust-badge">
+                    <div class="trust-badge-value">1,362</div>
+                    <div class="trust-badge-label">Samples/sec (GPU)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!--  FEATURES SECTION                                   -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">Features</div>
+                <p class="section-tagline">Everything you need, nothing you don't</p>
+                <h2 class="section-title">
+                    Achieve <span class="highlight">document clarity</span> and take control of your health program analysis with powerful AI tools
+                </h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon-wrap">📝</div>
+                    <h3 class="feature-title">Text Classification</h3>
+                    <p class="feature-desc">
+                        Paste any health program text and get instant category predictions with confidence scores across all 5 categories.
+                    </p>
+                </div>
+
+                <div class="feature-card animate-on-scroll delay-1">
+                    <div class="feature-icon-wrap">📤</div>
+                    <h3 class="feature-title">Document Upload</h3>
+                    <p class="feature-desc">
+                        Upload PDF or TXT files directly. Our engine extracts text and classifies the entire document with detailed results.
+                    </p>
+                </div>
+
+                <div class="feature-card animate-on-scroll delay-2">
+                    <div class="feature-icon-wrap">⚡</div>
+                    <h3 class="feature-title">Batch Processing</h3>
+                    <p class="feature-desc">
+                        Process up to 20 documents at once with real-time progress tracking and individual classification results.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!--  HOW IT WORKS SECTION                               -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <section class="how-section" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">How It Works</div>
+                <h2 class="section-title">
+                    Classify Your Documents in <span class="highlight">3 Easy Steps</span>
+                </h2>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Upload or Paste</h3>
+                    <p class="step-desc">
+                        Paste text directly or upload PDF/TXT files from your health program documents.
+                    </p>
+                </div>
+
+                <div class="step-card animate-on-scroll delay-1">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">AI Analysis</h3>
+                    <p class="step-desc">
+                        Our DistilBERT model analyzes the content and classifies it across 5 public health categories.
+                    </p>
+                </div>
+
+                <div class="step-card animate-on-scroll delay-2">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Get Results</h3>
+                    <p class="step-desc">
+                        Receive instant predictions with confidence scores, detailed breakdowns, and category insights.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!--  APPLICATION SECTION (Existing Classifier)          -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div id="app-section">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <span class="logo-icon">🏥</span>
+                        <h1 class="logo-text">Health Document Classifier</h1>
+                    </div>
+                    <div class="model-status">
+                        <span class="status-indicator" id="modelStatus">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Loading...</span>
+                        </span>
+                    </div>
+                </div>
+                <p class="header-subtitle">AI-powered classification for Indian public health programs</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="container">
+
+                <!-- Tab Navigation -->
+                <div class="tabs">
+                    <button class="tab-button active" data-tab="text">
+                        <span class="tab-icon">📝</span>
+                        Text Classification
+                    </button>
+                    <button class="tab-button" data-tab="upload">
+                        <span class="tab-icon">📤</span>
+                        File Upload
+                    </button>
+                    <button class="tab-button" data-tab="batch">
+                        <span class="tab-icon">📊</span>
+                        Batch Processing
+                    </button>
+                    <button class="tab-button" data-tab="info">
+                        <span class="tab-icon">ℹ️</span>
+                        Dashboard
+                    </button>
+                </div>
+
+                <!-- Tab Content -->
+                <div class="tab-content">
+
+                    <!-- Text Classification Tab -->
+                    <div class="tab-pane active" id="tab-text">
+                        <div class="card">
+                            <h2 class="card-title">Classify Text Document</h2>
+                            <p class="card-description">
+                                Paste text from a health program document to classify it into categories like
+                                TB Control, Immunization, Mental Health, Vector Borne Disease, or Mixed.
+                            </p>
+
+                            <form id="textForm" class="form">
+                                <div class="form-group">
+                                    <label for="textInput" class="form-label">
+                                        Document Text
+                                        <span class="char-count" id="charCount">0 characters</span>
+                                    </label>
+                                    <textarea
+                                        id="textInput"
+                                        class="form-textarea"
+                                        placeholder="Paste your document text here... (minimum 10 characters)"
+                                        rows="10"
+                                    ></textarea>
+                                </div>
+
+                                <div class="form-actions">
+                                    <button type="submit" class="btn btn-primary" id="classifyBtn">
+                                        <span class="btn-icon">🔍</span>
+                                        Classify Document
+                                    </button>
+                                    <button type="button" class="btn btn-secondary" id="clearBtn">
+                                        <span class="btn-icon">🗑️</span>
+                                        Clear
+                                    </button>
+                                    <button type="button" class="btn btn-secondary" id="exampleBtn">
+                                        <span class="btn-icon">💡</span>
+                                        Load Example
+                                    </button>
+                                </div>
+                            </form>
+
+                            <!-- Results -->
+                            <div id="textResults" class="results" style="display: none;"></div>
+                        </div>
+                    </div>
+
+                    <!-- File Upload Tab -->
+                    <div class="tab-pane" id="tab-upload">
+                        <div class="card">
+                            <h2 class="card-title">Upload Document File</h2>
+                            <p class="card-description">
+                                Upload a text or PDF file to classify. Supported formats: .txt, .pdf
+                            </p>
+
+                            <form id="uploadForm" class="form">
+                                <div class="upload-area" id="uploadArea">
+                                    <div class="upload-content">
+                                        <span class="upload-icon">📁</span>
+                                        <p class="upload-text">
+                                            <strong>Click to select file</strong> or drag and drop
+                                        </p>
+                                        <p class="upload-hint">Supported: .txt, .pdf (Max 10MB)</p>
+                                        <input
+                                            type="file"
+                                            id="fileInput"
+                                            class="file-input"
+                                            accept=".txt,.pdf"
+                                            hidden
+                                        >
+                                    </div>
+                                </div>
+
+                                <div id="selectedFile" class="selected-file" style="display: none;"></div>
+
+                                <div class="form-actions" id="uploadActions" style="display: none;">
+                                    <button type="submit" class="btn btn-primary" id="uploadBtn">
+                                        <span class="btn-icon">📤</span>
+                                        Upload & Classify
+                                    </button>
+                                    <button type="button" class="btn btn-secondary" id="cancelBtn">
+                                        <span class="btn-icon">✖️</span>
+                                        Cancel
+                                    </button>
+                                </div>
+                            </form>
+
+                            <!-- Results -->
+                            <div id="uploadResults" class="results" style="display: none;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Batch Processing Tab -->
+                    <div class="tab-pane" id="tab-batch">
+                        <div class="card">
+                            <h2 class="card-title">Batch Processing</h2>
+                            <p class="card-description">
+                                Upload multiple files for batch classification (max 20 files)
+                            </p>
+
+                            <form id="batchForm" class="form">
+                                <div class="upload-area" id="batchUploadArea">
+                                    <div class="upload-content">
+                                        <span class="upload-icon">📚</span>
+                                        <p class="upload-text">
+                                            <strong>Click to select multiple files</strong> or drag and drop
+                                        </p>
+                                        <p class="upload-hint">Supported: .txt, .pdf (Max 20 files)</p>
+                                        <input
+                                            type="file"
+                                            id="batchFileInput"
+                                            class="file-input"
+                                            accept=".txt,.pdf"
+                                            multiple
+                                            hidden
+                                        >
+                                    </div>
+                                </div>
+
+                                <div id="batchFileList" class="batch-file-list" style="display: none;"></div>
+
+                                <div class="form-actions" id="batchActions" style="display: none;">
+                                    <button type="submit" class="btn btn-primary" id="batchBtn">
+                                        <span class="btn-icon">⚡</span>
+                                        Process Batch
+                                    </button>
+                                    <button type="button" class="btn btn-secondary" id="batchCancelBtn">
+                                        <span class="btn-icon">✖️</span>
+                                        Cancel
+                                    </button>
+                                </div>
+
+                                <!-- Progress -->
+                                <div id="batchProgress" class="batch-progress" style="display: none;">
+                                    <div class="progress-bar">
+                                        <div id="progressFill" class="progress-fill"></div>
+                                    </div>
+                                    <p id="progressText" class="progress-text">Processing files...</p>
+                                </div>
+                            </form>
+
+                            <!-- Results -->
+                            <div id="batchResults" class="results" style="display: none;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Model Info Tab -->
+                    <div class="tab-pane" id="tab-info">
+                        <div class="card">
+                            <h2 class="card-title">Dashboard Analytics</h2>
+                            <div id="modelInfo" class="model-info">
+                                <div class="loading">Loading dashboard statistics...</div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </main>
+
+    </div><!-- end #app-section -->
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!--  FOOTER                                             -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">H</div>
+                        <span class="footer-logo-text">HealthDoc AI</span>
+                    </div>
+                    <p>AI-powered health document classification for Indian public health programs. Built with DistilBERT and trained on comprehensive datasets.</p>
+                </div>
+
+                <div class="footer-col">
+                    <div class="footer-col-title">Product</div>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#app-section">Classifier</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <div class="footer-col-title">Resources</div>
+                    <ul>
+                        <li><a href="/docs" target="_blank">API Documentation</a></li>
+                        <li><a href="/redoc" target="_blank">API Reference</a></li>
+                        <li><a href="/health" target="_blank">Health Check</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <div class="footer-col-title">Technology</div>
+                    <ul>
+                        <li><a href="#">DistilBERT</a></li>
+                        <li><a href="#">FastAPI</a></li>
+                        <li><a href="#">PyTorch</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Health Document Classifier | Powered by DistilBERT</p>
+                <p>
+                    <a href="/docs" target="_blank">API Documentation</a> &nbsp;|&nbsp;
+                    <a href="https://github.com" target="_blank">GitHub</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay" style="display: none;">
+        <div class="spinner"></div>
+        <p class="loading-text">Processing...</p>
+    </div>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>

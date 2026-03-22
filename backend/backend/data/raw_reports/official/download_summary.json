@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-03-22T13:30:24.978212",
+  "statistics": {
+    "total_downloaded": 65,
+    "total_skipped": 0,
+    "total_failed": 3,
+    "by_source": {
+      "National Health Mission (NHM), MoHFW": 15,
+      "National Centre for Vector Borne Diseases Control (NCVBDC), MoHFW": 48,
+      "Government of Tamil Nadu - Health and Family Welfare Department": 2
+    }
+  }
+}

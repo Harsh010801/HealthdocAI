@@ -1,0 +1,243 @@
+{
+  "taxonomy_version": "1.0",
+  "description": "4-level hierarchical label taxonomy for Indian public health program classification",
+  "root": "Public_Health",
+  "hierarchy": {
+    "TB_Control": {
+      "label_id": 0,
+      "display_name": "Tuberculosis (TB) Control",
+      "parent": null,
+      "description": "Policies, programs, and interventions targeting Tuberculosis elimination in India.",
+      "color": "#e53935",
+      "icon": "🫁",
+      "children": {
+        "Active_Case_Finding": {
+          "display_name": "Active Case Finding (ACF)",
+          "description": "Community-level screening to detect unreached TB patients.",
+          "keywords": ["ACF", "active case finding", "screening camps", "community detection", "ILI", "SARI", "influenza-like illness"],
+          "children": {
+            "High_Risk_Cohort_Screening": {
+              "display_name": "High-Risk Cohort Screening",
+              "description": "Targeted ACF in diabetic, CKD, immunosuppressed populations."
+            },
+            "ILI_SARI_TB_Co_Screening": {
+              "display_name": "ILI/SARI Co-Screening",
+              "description": "Screening patients with Influenza-Like Illness for co-existing TB."
+            }
+          }
+        },
+        "Diagnostic_Infrastructure": {
+          "display_name": "Diagnostic Infrastructure",
+          "description": "Laboratory expansion and diagnostic equipment for TB.",
+          "keywords": ["LPA", "line probe assay", "CBNAAT", "TrueNat", "GeneXpert", "drug susceptibility", "laboratory", "diagnostic"],
+          "children": {
+            "LPA_Laboratory_Expansion": {
+              "display_name": "LPA Laboratory Expansion",
+              "description": "First-line and second-line Line Probe Assay lab certification."
+            },
+            "Drug_Resistant_TB": {
+              "display_name": "Drug-Resistant TB (DR-TB)",
+              "description": "MDR-TB and XDR-TB diagnostic and treatment protocols."
+            }
+          }
+        },
+        "Program_Management": {
+          "display_name": "NTEP Program Management",
+          "description": "Administrative, financial, and data management of NTEP.",
+          "keywords": ["NTEP", "national tuberculosis elimination programme", "DOT", "Ni-kshay", "RNTCP", "e2 project", "expand elevate", "CDC"],
+          "children": {
+            "Nikshay_Platform": {
+              "display_name": "Ni-kshay Digital Platform",
+              "description": "Patient notification and tracking via Ni-kshay portal."
+            },
+            "Expand_ELEVATE": {
+              "display_name": "Expand ELEVATE (E2) Project",
+              "description": "CDC collaboration for real-time data analytics for TB departments."
+            }
+          }
+        }
+      },
+      "keywords": [
+        "tuberculosis", "TB", "NTEP", "RNTCP", "ACF", "active case finding",
+        "LPA", "line probe assay", "CBNAAT", "TrueNat", "DR-TB", "MDR-TB",
+        "Ni-kshay", "DOT", "directly observed therapy", "sputum", "pulmonary",
+        "anti-tubercular", "ATT", "expand elevate", "bacillary"
+      ]
+    },
+    "Immunization": {
+      "label_id": 1,
+      "display_name": "Immunization & Maternal-Child Health",
+      "parent": null,
+      "description": "Vaccination programs, maternal health schemes, and child health tracking systems.",
+      "color": "#43a047",
+      "icon": "💉",
+      "children": {
+        "Universal_Immunization": {
+          "display_name": "Universal Immunization Programme (UIP)",
+          "description": "Routine immunization for children against preventable diseases.",
+          "keywords": ["UIP", "universal immunization", "BCG", "DPT", "OPV", "hepatitis B", "measles", "rubella", "vaccination schedule", "cold chain"],
+          "children": {
+            "Pulse_Polio": {
+              "display_name": "Pulse Polio Campaign",
+              "description": "National immunization day campaigns for polio eradication."
+            },
+            "Mission_Indradhanush": {
+              "display_name": "Intensified Mission Indradhanush",
+              "description": "Catch-up immunization for under-vaccinated children."
+            }
+          }
+        },
+        "Maternal_Health": {
+          "display_name": "Maternal Health Schemes",
+          "description": "Schemes supporting safe motherhood and institutional deliveries.",
+          "keywords": ["JSY", "janani suraksha yojana", "JSSK", "ANC", "antenatal", "institutional delivery", "maternity", "pregnancy", "PNC", "postnatal"],
+          "children": {
+            "JSY_Incentives": {
+              "display_name": "JSY Beneficiary Incentives",
+              "description": "Financial incentives for BPL mothers for institutional deliveries."
+            },
+            "PMSMA": {
+              "display_name": "Pradhan Mantri Surakshit Matritva Abhiyan",
+              "description": "Monthly antenatal check-up drive on the 9th of every month."
+            }
+          }
+        },
+        "Child_Tracking_Systems": {
+          "display_name": "Mother & Child Tracking Systems",
+          "description": "Digital platforms for real-time tracking of mother and child health outcomes.",
+          "keywords": ["MCTS", "RCH portal", "Anmol", "ANM online", "HMIS", "MCTFC", "mother child tracking", "health management information"],
+          "children": {
+            "Anmol_Platform": {
+              "display_name": "ANM Online (Anmol) Application",
+              "description": "Mobile-based digital health record system for ANMs."
+            }
+          }
+        }
+      },
+      "keywords": [
+        "immunization", "vaccination", "vaccine", "UIP", "BCG", "DPT", "OPV",
+        "polio", "pulse polio", "measles", "rubella", "hepatitis", "cold chain",
+        "JSY", "janani suraksha", "antenatal", "ANC", "MCTS", "anmol",
+        "HMIS", "mother child", "maternal", "neonatal", "institutional delivery",
+        "RKSK", "adolescent health", "kishor swasthya"
+      ]
+    },
+    "Mental_Health": {
+      "label_id": 2,
+      "display_name": "Mental Health Programs",
+      "parent": null,
+      "description": "Government mental health frameworks, psychiatric care, and psychosocial intervention initiatives.",
+      "color": "#7b1fa2",
+      "icon": "🧠",
+      "children": {
+        "NMHP_Framework": {
+          "display_name": "National Mental Health Programme (NMHP)",
+          "description": "National framework for community mental health services.",
+          "keywords": ["NMHP", "national mental health programme", "DMHP", "district mental health programme", "CMC", "community mental health"],
+          "children": {
+            "DMHP_Districts": {
+              "display_name": "District Mental Health Programme (DMHP)",
+              "description": "Rolling out mental health services at district level through DMHP."
+            },
+            "Tele_MANAS": {
+              "display_name": "Tele Mental Health Assistance (Tele-MANAS)",
+              "description": "24/7 tele-mental health helpline integrating counseling and psychiatry."
+            }
+          }
+        },
+        "Adolescent_Mental_Health": {
+          "display_name": "Adolescent & School Mental Health",
+          "description": "Mental health services integrated into schools and adolescent programs.",
+          "keywords": ["RKSK", "rashtriya kishor swasthya", "student counseling", "school health", "ayushman bharat school", "adolescent", "youth mental health"],
+          "children": {
+            "Wellness_Centres": {
+              "display_name": "Health & Wellness Centres (HWC)",
+              "description": "Ab-HWC providing mental health screening and counseling in communities."
+            }
+          }
+        },
+        "Psychiatric_Services": {
+          "display_name": "Psychiatric Care & Substance Abuse",
+          "description": "In-patient and out-patient psychiatric services and de-addiction centres.",
+          "keywords": ["psychiatry", "schizophrenia", "bipolar", "depression", "anxiety", "PHQ-9", "de-addiction", "substance abuse", "psychosocial", "counseling"],
+          "children": {
+            "De_addiction": {
+              "display_name": "De-Addiction & Rehabilitation",
+              "description": "Substance abuse treatment and rehabilitation programs."
+            }
+          }
+        }
+      },
+      "keywords": [
+        "mental health", "NMHP", "DMHP", "psychiatry", "psychiatric", "depression",
+        "anxiety", "bipolar", "schizophrenia", "suicide", "suicidal", "psychosocial",
+        "counseling", "counselling", "Tele-MANAS", "tele manas", "mental wellness",
+        "PHQ-9", "emotional", "behavior", "substance abuse", "de-addiction",
+        "RKSK", "adolescent health", "school health wellness", "peer educator"
+      ]
+    },
+    "Vector_Borne_Disease": {
+      "label_id": 3,
+      "display_name": "Vector-Borne Disease Control",
+      "parent": null,
+      "description": "Entomological surveillance, larvicidal operations, and outbreak prevention for vector-borne diseases.",
+      "color": "#f57c00",
+      "icon": "🦟",
+      "children": {
+        "Malaria_Control": {
+          "display_name": "Malaria Control Programme",
+          "description": "NVBDCP strategies for malaria prevention and treatment.",
+          "keywords": ["malaria", "NVBDCP", "API", "annual parasite incidence", "ACT", "RDT", "rapid diagnostic", "indoor residual spraying", "IRS", "ITN", "LLIN"],
+          "children": {
+            "LLIN_Distribution": {
+              "display_name": "Long-Lasting Insecticidal Nets (LLIN)",
+              "description": "Distribution of medicated bed nets to endemic populations."
+            },
+            "IRS_Operations": {
+              "display_name": "Indoor Residual Spraying (IRS)",
+              "description": "Scheduled IRS campaigns in high-burden districts."
+            }
+          }
+        },
+        "Dengue_Chikungunya": {
+          "display_name": "Dengue & Chikungunya Control",
+          "description": "Source reduction, surveillance, and rapid response for Dengue and Chikungunya.",
+          "keywords": ["dengue", "chikungunya", "aedes aegypti", "NS1", "platelet", "fogging", "source reduction", "container breeding", "larval survey"],
+          "children": {
+            "Dengue_Surveillance": {
+              "display_name": "Dengue Epidemiological Surveillance",
+              "description": "Lab-confirmed dengue tracking and cluster investigation."
+            }
+          }
+        },
+        "Filariasis_Control": {
+          "display_name": "Lymphatic Filariasis & Kala-azar Control",
+          "description": "Mass drug administration and filariasis elimination strategies.",
+          "keywords": ["filaria", "filariasis", "lymphatic filariasis", "MDA", "mass drug administration", "DEC", "albendazole", "Kala-azar", "visceral leishmaniasis"],
+          "children": {
+            "MDA_Campaign": {
+              "display_name": "Mass Drug Administration (MDA)",
+              "description": "Annual MDA rounds for elimination of lymphatic filariasis."
+            }
+          }
+        },
+        "Entomological_Surveillance": {
+          "display_name": "Entomological Surveillance & Vector Control",
+          "description": "Monitoring mosquito breeding, density, and resistance patterns.",
+          "keywords": ["entomological", "larvae", "larvicide", "temephos", "vector control", "mosquito breeding", "ovitrap", "stagnant water", "spray"],
+          "children": {}
+        }
+      },
+      "keywords": [
+        "malaria", "dengue", "chikungunya", "filaria", "filariasis", "Kala-azar",
+        "Japanese encephalitis", "JE", "vector", "mosquito", "larvae", "larvicide",
+        "fogging", "IRS", "indoor residual spraying", "LLIN", "ITN", "medicated net",
+        "entomological", "NVBDCP", "national vector borne disease", "aedes",
+        "anopheles", "plasmodium", "MDA", "mass drug administration", "Zika"
+      ]
+    }
+  },
+  "keyword_index": {
+    "_meta": "Pre-flattened keyword-to-label mapping for fast keyword boosting at inference time"
+  }
+}
